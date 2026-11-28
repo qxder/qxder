@@ -36,7 +36,7 @@
 - 🎵 J-Pop & Musical Theatre
 - 🎮 PC & Console Gaming
 - ✈️ Traveling
-
+- 🌸 Anime
 ---
 
 <p align="center">
