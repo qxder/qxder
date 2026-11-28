@@ -30,6 +30,7 @@
 - Large Language Models
 - Natural Language Processing
 - AI Agents & Automation
+- Applied Machine Learning
 
 ## Beyond Coding
 
